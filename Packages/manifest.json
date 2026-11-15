@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "com.unity.pipeline": "0.6.0-exp.1",
     "com.unity.addressables": "2.11.2",
     "com.unity.collections": "6.6.0",
     "com.unity.ide.visualstudio": "2.0.26",
